@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Prediction AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚽ AI Football Predictor</h1>
+            <p>Intelligence Artificielle · Prédictions Ultra-Fiables · Apprentissage Continu</p>
+        </header>
+
+        <nav class="filters">
+            <button class="filter-btn active" data-filter="all">Tous les matchs</button>
+            <button class="filter-btn" data-filter="live">🔴 En direct</button>
+            <button class="filter-btn" data-filter="upcoming">📅 À venir</button>
+            <select id="league-filter" class="filter-select">
+                <option value="">Toutes les ligues</option>
+                <option value="PL">Premier League</option>
+                <option value="BL1">Bundesliga</option>
+                <option value="SA">La Liga</option>
+                <option value="FL1">Ligue 1</option>
+                <option value="PD">Serie A</option>
+            </select>
+        </nav>
+
+        <main>
+            <section id="matches-section">
+                <div class="matches-header">
+                    <h2>Matchs des 3 prochains jours</h2>
+                    <span class="matches-count" id="matches-count">Chargement...</span>
+                </div>
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i> Chargement des matchs...
+                </div>
+                <div id="matches-list" class="matches-list"></div>
+            </section>
+        </main>
+
+        <div id="prediction-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="prediction-content"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>⚠️ Avertissement : Les prédictions de l'IA sont des analyses statistiques. Jouez responsable.</p>
+            <p>&copy; 2026 AI Football Predictor. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
